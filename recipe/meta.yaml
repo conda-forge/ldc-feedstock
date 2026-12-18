@@ -1,5 +1,5 @@
 {% set name = "ldc" %}
-{% set version = "1.42.0" %}
+{% set version = "1.43.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://github.com/ldc-developers/ldc/releases/download/v{{ version }}/ldc-{{ version }}-src.tar.gz  # [unix]
-  sha256: 9bb0f628f869f7fc7b53c381a79742d29c17552c6f1a56b0a02aa289e65a0e3b  # [unix]
+  sha256: d655aad0daf0ce9a17b2ffffb947bb79ec6968bc7fb88bc918316dbe78c616e7  # [unix]
 
   # Use the pre-built binaries for windows.
   url: https://github.com/ldc-developers/ldc/releases/download/v{{ version }}/ldc2-{{ version }}-windows-x64.7z  # [win]
-  sha256: 5b16bf2a44d7fb6b8012f932c8760603dab6307968c3112cc578b5690f46b5c8  # [win]
+  sha256: 60ae3d5e34287aa25433c7550520060a52f9f212e3d5ff6472a9067d8d17e47e  # [win]
 
 build:
   number: 0
